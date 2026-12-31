@@ -3,6 +3,24 @@
 What we settled, why, and what we chose against. Newest first.
 Design decisions made before this file existed are in the Figma file, on page "00 · Decisiones y notas".
 
+## 2026-12-31: Home messages become cards you can dismiss
+
+**Decision:** The balance explanation and the Riesgo or Faltante message on Home become cards with a close button. Dismissing the Riesgo or Faltante card leaves its badge in place. Tapping the badge opens a modal that explains why it is there.
+
+**Why:** Both texts read as messages, so they should look and behave like messages. The badge stays because of the 2026-09-30 rule that an empty Home means everything is fine.
+
+**Options considered (what remains after dismissing the warning):**
+
+| Option | Gain | Cost |
+| --- | --- | --- |
+| The badge (chosen) | A problem is always visible | The warning can't be cleared completely |
+| Nothing, until the forecast changes | Cleanest Home | A dismissed risk looks the same as no risk |
+| The whole card | Amount and date always in view | The warning can't be dismissed |
+
+**Proposed, not yet confirmed:** The modal slides up from the bottom, like the sync problems sheet. Tapping the available amount brings the explanation back.
+
+**Status:** Behavior chosen. Design proposed on page 04 of the Figma copy.
+
 ## 2026-12-31: Badge tint is a brighter yellow, with dark text in light mode
 
 **Decision:** Riesgo uses a tint of yellow #FFB900. In light mode the label of both badges is near-black (#191919), and the icon keeps the status color: amber #9A6700 for Riesgo, red #C9372C for Faltante. In dark mode the label and icon use the bright status color.
